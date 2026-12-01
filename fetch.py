@@ -5,9 +5,9 @@ import base64
 # 填入你确认能提取到节点明文的镜像或网页源地址
 URLS = [
     "https://alvin9999.com/v2ray%e5%85%8d%e8%b4%b9%e8%b4%a6%e5%8f%b7/",
-    "https://gitlab.com/zhifan999/fq/-/wikis/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7"
-    "https://alvin9999.com/ss%e5%85%8d%e8%b4%b9%e8%b4%a6%e5%8f%b7/"
-    "https://gitlab.com/zhifan999/fq/-/wikis/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7"
+    "https://gitlab.com/zhifan999/fq/-/wikis/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7",
+    "https://alvin9999.com/ss%e5%85%8d%e8%b4%b9%e8%b4%a6%e5%8f%b7/",
+    "https://gitlab.com/zhifan999/fq/-/wikis/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7",
 ]
 
 # 匹配常见代理协议链接的正则
