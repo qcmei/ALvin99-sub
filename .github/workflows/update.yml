@@ -1,0 +1,31 @@
+name: Update Nodes Subscription
+
+on:
+  schedule:
+    - cron: '0 */2 * * *' # 每2小时自动运行一次
+  workflow_dispatch:      # 允许在网页端手动点击立即运行
+
+permissions:
+  contents: write         # 赋予脚本写入仓库文件的权限
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run fetch script
+        run: python fetch.py
+
+      - name: Commit and push if changed
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@://github.com"
+          git add sub.txt
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update nodes" && git push)
